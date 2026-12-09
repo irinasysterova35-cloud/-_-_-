@@ -1,0 +1,5 @@
+.vscode/
+*.tmp
+Thumbs.db
+.DS_Store
+secret.key
